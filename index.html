@@ -1,0 +1,266 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Engineering Portfolio</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: #0b0f19;
+  color: #f1f5f9;
+  font-family: Arial, sans-serif;
+  line-height: 1.7;
+}
+
+header {
+  padding: 22px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #252d3b;
+  position: sticky;
+  top: 0;
+  background: #0b0f19;
+}
+
+.logo { color: #62d6a5; font-size: 21px; font-weight: bold; }
+
+nav a {
+  color: #cbd5e1;
+  text-decoration: none;
+  margin-left: 20px;
+  font-size: 14px;
+}
+
+.hero {
+  padding: 110px 10%;
+  text-align: center;
+  background: radial-gradient(ellipse at top, #183c3b, #0b0f19 65%);
+}
+
+.tag {
+  color: #62d6a5;
+  letter-spacing: 3px;
+  font-size: 12px;
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  font-size: clamp(38px, 7vw, 68px);
+  line-height: 1.15;
+  margin: 25px 0;
+}
+
+.hero h1 span { color: #62d6a5; }
+
+.hero p {
+  color: #aab5c5;
+  max-width: 600px;
+  margin: auto;
+  font-size: 17px;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 12px 25px;
+  background: #62d6a5;
+  color: #08120e;
+  border-radius: 7px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+section { padding: 75px 10%; }
+
+.section-title {
+  font-size: 30px;
+  margin-bottom: 12px;
+}
+
+.section-subtitle {
+  color: #94a3b8;
+  margin-bottom: 35px;
+}
+
+.about-box, .project, .skill {
+  background: #141c29;
+  border: 1px solid #293547;
+  border-radius: 12px;
+}
+
+.about-box { padding: 30px; color: #bdc8d6; }
+
+.projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+}
+
+.project { padding: 25px; transition: 0.2s; }
+
+.project:hover {
+  border-color: #62d6a5;
+  transform: translateY(-4px);
+}
+
+.project-icon { font-size: 35px; margin-bottom: 15px; }
+
+.project h3 { margin-bottom: 10px; }
+
+.project p, .skill { color: #aab5c5; }
+
+.project small { color: #62d6a5; }
+
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.skill { padding: 12px 18px; }
+
+.contact-box {
+  text-align: center;
+  background: #141c29;
+  border: 1px solid #293547;
+  padding: 40px 20px;
+  border-radius: 12px;
+}
+
+.contact-box p { color: #aab5c5; }
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #748196;
+  border-top: 1px solid #293547;
+  font-size: 13px;
+}
+
+@media(max-width: 600px) {
+  header { padding: 18px 5%; }
+  nav a { margin-left: 9px; font-size: 12px; }
+  section { padding: 55px 6%; }
+  .hero { padding: 85px 6%; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">ENGINEER.PORTFOLIO</div>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <div class="tag">Engineering • Innovation • Design</div>
+  <h1>Building Ideas<br>Into <span>Reality.</span></h1>
+  <p>
+    Hello! I'm [Your Name], an aspiring engineer
+    passionate about technology, design,
+    problem-solving and creating things that matter.
+  </p>
+  <a href="#projects" class="btn">Explore My Projects →</a>
+</div>
+
+<section id="about">
+  <h2 class="section-title">About Me.</h2>
+  <p class="section-subtitle">A little introduction.</p>
+  <div class="about-box">
+    I'm an aspiring engineer interested in understanding
+    how things work and turning ideas into practical solutions.
+
+    <br><br>
+
+    I enjoy learning new technologies, developing projects,
+    experimenting with designs and continuously improving
+    my technical skills.
+
+    <br><br>
+
+    This portfolio documents my engineering journey,
+    projects, experiments and achievements.
+  </div>
+</section>
+
+<section id="projects">
+  <h2 class="section-title">My Projects.</h2>
+  <p class="section-subtitle">
+    A collection of my engineering work and experiments.
+  </p>
+
+  <div class="projects">
+
+    <div class="project">
+      <div class="project-icon">⚙️</div>
+      <h3>Mechanical Design</h3>
+      <p>Add your CAD models, technical drawings,
+      mechanical designs and calculations here.</p>
+      <br>
+      <small>CAD • Design • Engineering</small>
+    </div>
+
+    <div class="project">
+      <div class="project-icon">💡</div>
+      <h3>Electronics Project</h3>
+      <p>Showcase your circuits, electronics,
+      prototypes and experiments here.</p>
+      <br>
+      <small>Electronics • Circuits</small>
+    </div>
+
+    <div class="project">
+      <div class="project-icon">🤖</div>
+      <h3>Robotics & Automation</h3>
+      <p>Document your robotics, programming,
+      automation and technical projects here.</p>
+      <br>
+      <small>Robotics • Programming</small>
+    </div>
+
+  </div>
+</section>
+
+<section id="skills">
+  <h2 class="section-title">Technical Skills.</h2>
+  <p class="section-subtitle">
+    Tools and technologies I'm learning.
+  </p>
+
+  <div class="skills">
+    <div class="skill">Problem Solving</div>
+    <div class="skill">Engineering Design</div>
+    <div class="skill">CAD Software</div>
+    <div class="skill">Programming</div>
+    <div class="skill">Technical Drawing</div>
+    <div class="skill">Research</div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="contact-box">
+    <h2>Let's Connect.</h2>
+    <p>Interested in my work? I'd love to connect.</p>
+    <a class="btn" href="mailto:your-email@example.com">
+      Contact Me
+    </a>
+  </div>
+</section>
+
+<footer>
+  © 2026 My Engineering Portfolio. Built with passion.
+</footer>
+
+</body>
+</html>
